@@ -1,37 +1,61 @@
 Pasos para crear una votación
 -----------------------------
 
-1. Seguir todos los pasos para [ejecutar el proyecto con docker](https://github.com/wadobo/votinus/#ejecutar-con-docker).
+### 1. Seguir todos los pasos para [ejecutar el proyecto con docker](https://github.com/wadobo/votinus/#ejecutar-con-docker).
 
-2. Entrar en http://localhost:8000/admin utilizando el usuario creado.
+### 2. Entrar en http://localhost:8000/admin utilizando el usuario creado.
 
-[FOTO]
+![Login admin](https://raw.githubusercontent.com/wadobo/votinus/master/resources/login.png)
 
-3. Crear votación (Voting), importante añadirnos como autoridad.
+### 3. Crear votación (Voting), importante añadirnos como autoridad.
 
-[FOTO]
+Click en Votings
+![Admin](https://raw.githubusercontent.com/wadobo/votinus/master/resources/admin.png)
 
-4. Antes de poder votar (http://localhost:8000/booth/<id_votacion>/), necesitamos completar los siguientes requisitos:
+Click en Add Voting 
+![Votación](https://raw.githubusercontent.com/wadobo/votinus/master/resources/voting.png)
+
+Rellenar campos, incluida autoridad y nueva pregunta
+![Nueva votación](https://raw.githubusercontent.com/wadobo/votinus/master/resources/new_voting.png)
+
+### 4. Antes de poder votar (http://localhost:8000/booth/<id_votacion>/), necesitamos completar los siguientes requisitos:
 
 * La votación está abierta
 * Intentas realizar el voto con un usuario que tenga los permisos necesarios (añadido en el censo)
 
 NOTA: podemos ver el estado de una votación entrando en http://localhost:8000/visualizer/<id_votacion>/
 
-4.1 Abrimos la votación
+#### 4.1 Abrimos la votación
 
-[FOTO]
+Seleccionamos la votación, seleccionamos Start y pulsamos en GO.
+![Comandos de votación](https://raw.githubusercontent.com/wadobo/votinus/master/resources/command_votings.png)
 
-4.2 Desde el admin (http://localhost:8000/admin), nos creamos diferentes usuarios y los añadimos al censo
+#### 4.2 Desde el admin (http://localhost:8000/admin), nos creamos diferentes usuarios y los añadimos al censo
 
-[FOTO]
+Entramos en User y añadimos nuevos usuarios
+![Lista de usuarios](https://raw.githubusercontent.com/wadobo/votinus/master/resources/users.png)
 
-5. Votamos (http://localhost:8000/booth/<id_votacion>/)
+![Nuevo usuario](https://raw.githubusercontent.com/wadobo/votinus/master/resources/new_user.png)
 
-6. Cerramos votación y hacemos el recuento. Al realizar el recuento, también se realiza un postprocesado de votos para aplicar identidad, cremallera, paridad o algún otro proceso de recuento.
+Los usuarios creados los añadimos al censo (Para ver el id de la votación y de los usuarios, podemos entrar en el usuario específico y ver en la url el id correspondiente):
+![Censo](https://raw.githubusercontent.com/wadobo/votinus/master/resources/new_census.png)
 
-[FOTO]
+### 5. Votamos (http://localhost:8000/booth/<id_votacion>/)
 
-7. Visualizamos los resultados (http://localhost:8000/visualizer/<id_votacion>/)
+![Login votación](https://raw.githubusercontent.com/wadobo/votinus/master/resources/booth.png)
 
-[TODO] foto del recuento
+![Usuario logeado en votación](https://raw.githubusercontent.com/wadobo/votinus/master/resources/booth_login.png)
+
+![Voto de usuario sin permisos](https://raw.githubusercontent.com/wadobo/votinus/master/resources/booth_unauth.png)
+
+![Voto de usuario con permisos](https://raw.githubusercontent.com/wadobo/votinus/master/resources/booth_success_vote.png)
+
+### 6. Cerramos votación y hacemos el recuento. Al realizar el recuento, también se realiza un postprocesado de votos para aplicar identidad, cremallera, paridad o algún otro proceso de recuento.
+
+Seleccionamos la votación, seleccionamos Stop y pulsamos en GO.
+Seleccionamos la votación, seleccionamos Tally y pulsamos en GO.
+![Comandos de votación](https://raw.githubusercontent.com/wadobo/votinus/master/resources/command_votings.png)
+
+### 7. Visualizamos los resultados (http://localhost:8000/visualizer/<id_votacion>/)
+
+![Resultados](https://raw.githubusercontent.com/wadobo/votinus/master/resources/visualizer_results.png)
