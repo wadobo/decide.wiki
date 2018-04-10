@@ -1,1 +1,1 @@
-Welcome to the votinus wiki!
+[Como funciona Votinus](https://github.com/wadobo/votinus/wiki/Como-funciona-Votinus)
