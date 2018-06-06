@@ -1,1 +1,1 @@
-[Como funciona Votinus](https://github.com/wadobo/votinus/wiki/Como-funciona-Votinus)
+[Como funciona Decide](https://github.com/wadobo/decide/wiki/Como-funciona-Decide)
