@@ -3,7 +3,7 @@ Pasos para crear una votación
 
 ### 1. Seguir todos los pasos para [ejecutar el proyecto con docker](https://github.com/wadobo/decide/#ejecutar-con-docker).
 
-### 2. Entrar en http://localhost:8000/admin utilizando el usuario creado.
+### 2. Entrar en http://10.5.0.1:8000/admin utilizando el usuario creado.
 
 ![Login admin](https://raw.githubusercontent.com/wadobo/decide/master/resources/login.png)
 
@@ -18,19 +18,19 @@ Click en Add Voting
 Rellenar campos, incluida autoridad y nueva pregunta
 ![Nueva votación](https://raw.githubusercontent.com/wadobo/decide/master/resources/new_voting.png)
 
-### 4. Antes de poder votar (http://localhost:8000/booth/<id_votacion>/), necesitamos completar los siguientes requisitos:
+### 4. Antes de poder votar (http://10.5.0.1:8000/booth/<id_votacion>/), necesitamos completar los siguientes requisitos:
 
 * La votación está abierta
 * Intentas realizar el voto con un usuario que tenga los permisos necesarios (añadido en el censo)
 
-NOTA: podemos ver el estado de una votación entrando en http://localhost:8000/visualizer/<id_votacion>/
+NOTA: podemos ver el estado de una votación entrando en http://10.5.0.1:8000/visualizer/<id_votacion>/
 
 #### 4.1 Abrimos la votación
 
 Seleccionamos la votación, seleccionamos Start y pulsamos en GO.
 ![Comandos de votación](https://raw.githubusercontent.com/wadobo/decide/master/resources/command_votings.png)
 
-#### 4.2 Desde el admin (http://localhost:8000/admin), nos creamos diferentes usuarios y los añadimos al censo
+#### 4.2 Desde el admin (http://10.5.0.1:8000/admin), nos creamos diferentes usuarios y los añadimos al censo
 
 Entramos en User y añadimos nuevos usuarios
 ![Lista de usuarios](https://raw.githubusercontent.com/wadobo/decide/master/resources/users.png)
@@ -40,7 +40,7 @@ Entramos en User y añadimos nuevos usuarios
 Los usuarios creados los añadimos al censo (Para ver el id de la votación y de los usuarios, podemos entrar en el usuario específico y ver en la url el id correspondiente):
 ![Censo](https://raw.githubusercontent.com/wadobo/decide/master/resources/new_census.png)
 
-### 5. Votamos (http://localhost:8000/booth/<id_votacion>/)
+### 5. Votamos (http://10.5.0.1:8000/booth/<id_votacion>/)
 
 ![Login votación](https://raw.githubusercontent.com/wadobo/decide/master/resources/booth.png)
 
@@ -56,6 +56,6 @@ Seleccionamos la votación, seleccionamos Stop y pulsamos en GO.
 Seleccionamos la votación, seleccionamos Tally y pulsamos en GO.
 ![Comandos de votación](https://raw.githubusercontent.com/wadobo/decide/master/resources/command_votings.png)
 
-### 7. Visualizamos los resultados (http://localhost:8000/visualizer/<id_votacion>/)
+### 7. Visualizamos los resultados (http://10.5.0.1:8000/visualizer/<id_votacion>/)
 
 ![Resultados](https://raw.githubusercontent.com/wadobo/decide/master/resources/visualizer_results.png)
