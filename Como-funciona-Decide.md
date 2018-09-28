@@ -16,6 +16,7 @@ Click en Add Voting
 ![Votación](https://raw.githubusercontent.com/wadobo/decide/master/resources/voting.png)
 
 Rellenar campos, incluida autoridad y nueva pregunta
+Para la autoridad, utilizar la url: http://10.5.0.1:8000
 ![Nueva votación](https://raw.githubusercontent.com/wadobo/decide/master/resources/new_voting.png)
 
 ### 4. Antes de poder votar (http://10.5.0.1:8000/booth/<id_votacion>/), necesitamos completar los siguientes requisitos:
